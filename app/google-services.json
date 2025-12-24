@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "319740461570",
+    "project_id": "labinventory-bee3c",
+    "storage_bucket": "labinventory-bee3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319740461570:android:26835ae57cd13334dd9d1b",
+        "android_client_info": {
+          "package_name": "com.example.inventra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKSYxz9GQdr8Tf-jaeOVatT-Q_eZu1q7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
